@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian: #070709;
+  --color-surface: #0E0E14;
+  --color-surface-elevated: #15141F;
+  --color-lavender: #C4B5FD;
+  --color-lavender-soft: #9B99AD;
+  --color-gold: #D4AF37;
+  --color-platinum: #F5F4F8;
+
+  --font-display: "Outfit", system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, sans-serif;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --bg-canvas: #070709;
+    --bg-surface: #0E0E14;
+    --text-primary: #F5F4F8;
+    --text-muted: #9B99AD;
+    --accent-lavender: #C4B5FD;
+    --accent-gold: #D4AF37;
+  }
+
+  html {
+    background-color: #070709;
+    color: #F5F4F8;
+    font-family: "Plus Jakarta Sans", system-ui, sans-serif;
+    scroll-behavior: auto;
+    overflow-x: clip;
+  }
+
+  body {
+    background-color: #070709;
+    color: #F5F4F8;
+    overflow-x: clip;
+  }
+}
+
+/* Subtle Architectural Surface Grid */
+.architectural-grid {
+  background-image:
+    linear-gradient(to right, rgba(196, 181, 253, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(196, 181, 253, 0.03) 1px, transparent 1px);
+  background-size: 72px 72px;
+}
+
+/* Bento Card Baseline */
+.bento-card {
+  background: linear-gradient(180deg, rgba(21, 20, 31, 0.92) 0%, rgba(14, 14, 20, 0.96) 100%);
+  border: 1px solid rgba(196, 181, 253, 0.12);
+  border-radius: 1.5rem;
+}
+
+.bento-card:hover {
+  border-color: rgba(212, 175, 55, 0.4);
+}
+
+/* Hide horizontal scrollbar cleanly on mobile domain tabs */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Custom Sleek Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #070709;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(196, 181, 253, 0.22);
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(212, 175, 55, 0.65);
+}
